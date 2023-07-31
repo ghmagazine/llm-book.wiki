@@ -2,7 +2,7 @@
 
 | 該当箇所 | 誤 | 正 | 対応 | 媒体 |
 |:---------|----|----|----|----|
-| 7.3.2節: compute_blue関数 | `references: list[str]` | `references: list[list[str]]` | 未 | 全て |
+| 7.3.2節: compute_bleu関数 | `references: list[str]` | `references: list[list[str]]` | 未 | 全て |
 | 6.3.7節: BertWithCrfForTokenClassificationクラスのforwardメソッド | `attention_mask: torch.Tensor = None, token_type_ids: torch.Tensor = None, labels: torch.Tensor = None,` | `attention_mask: torch.Tensor \| None = None, token_type_ids: torch.Tensor \| None = None, labels: torch.Tensor \| None = None,` | 未 | 全て |
 | 6.2.3節: `from seqeval.metrics import classification_report`の次の行 <br> 7.4.1節: `from transformers import BatchEncoding, PreTrainedTokenizer`の次の行 |  | `from typing import Any` | 未 | 全て |
 | 6.2.3節: convert_results_to_labels関数 <br> 6.3.1節: preprocess_data関数  <br> 6.3.2節: run_prediction関数、extract_entities関数  <br> 6.3.5節: find_error_results関数、output_text_with_label関数  <br> 6.3.6節: run_prediction_viterbi関数  <br> 6.3.7節: run_prediction_crf関数 <br> 7.4.1節: preprocess_data関数 <br> 7.4.2節: run_generation関数、postprocess_title関数| 関数の型ヒントの`any` | `Any` | 未 | 全て |
