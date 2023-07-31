@@ -2,6 +2,7 @@
 
 | 該当箇所 | 誤 | 正 | 対応 | 媒体 |
 |:---------|----|----|----|----|
+| 参考文献 | 日本語表記の名前の苗字と名前が逆に表記されている | 苗字と名前を正しい順序で表記する | 未 | 全て |
 | 7.3.2節: `compute_bleu`関数 | `references: list[str]` | `references: list[list[str]]` | 未 | 全て |
 | 6.3.7節: `BertWithCrfForTokenClassification`クラスの`forward`メソッド | `attention_mask: torch.Tensor = None, token_type_ids: torch.Tensor = None, labels: torch.Tensor = None,` | `attention_mask: torch.Tensor \| None = None, token_type_ids: torch.Tensor \| None = None, labels: torch.Tensor \| None = None,` | 未 | 全て |
 | 6.2.3節: `from seqeval.metrics import classification_report`の次の行 <br> 7.4.1節: `from transformers import BatchEncoding, PreTrainedTokenizer`の次の行 |  | `from typing import Any` | 未 | 全て |
