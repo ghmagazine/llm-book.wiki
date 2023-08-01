@@ -9,7 +9,7 @@
 | 6.2.3節: `from seqeval.metrics import classification_report`の前の行 <br> 7.4.1節: `from transformers import BatchEncoding, PreTrainedTokenizer`の前の行 |  | `from typing import Any` | 未 | 全て |
 | 6.2.3節: `convert_results_to_labels`関数 <br> 6.3.1節: `preprocess_data`関数  <br> 6.3.2節: `run_prediction`関数、`extract_entities`関数  <br> 6.3.5節: `find_error_results`関数、`output_text_with_label`関数  <br> 6.3.6節: `run_prediction_viterbi`関数  <br> 6.3.7節: `run_prediction_crf`関数 <br> 7.4.1節: `preprocess_data`関数 <br> 7.4.2節: `run_generation`関数、`postprocess_title`関数| 関数の型ヒントの`any` | `Any` | 未 | 全て |
 | 6.3.7節: `BertWithCrfForTokenClassification`クラスの`forward`メソッド | `attention_mask: torch.Tensor = None, token_type_ids: torch.Tensor = None, labels: torch.Tensor = None,` | `attention_mask: torch.Tensor \| None = None, token_type_ids: torch.Tensor \| None = None, labels: torch.Tensor \| None = None,` | 未 | 全て |
-| 7.3節 | n-gramに関する説明が繰り返されて表記されている | 繰り返された表記を削除 | 未 | ePubのみ |
+| 7.3節 | n-gramに関する説明が繰り返されて表記されている | 繰り返された表記を削除 | 第2刷 | ePubのみ |
 | 7.3.2節: `compute_bleu`関数 | `references: list[str]` | `references: list[list[str]]` | 未 | 全て |
 | 9.3.2節: `_async_batch_run_chatgpt`関数、`batch_run_chatgpt`関数 | `max_tokens: int`, `stop: str \| list[str]` | `max_tokens: int \| None`, `stop: str \| list[str] \| None` | 未 | 全て |
 | 参考文献 | 日本語表記の名前の苗字と名前が逆に表記されている | 苗字と名前を正しい順序で表記する | 未 | 全て |
