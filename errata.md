@@ -1,5 +1,9 @@
 # 「大規模言語モデル入門」正誤表
 
+下記の誤りについて、お詫びして訂正いたします。
+
+誤植を見つけられた方は、[Issues](https://github.com/ghmagazine/llm-book/issues)に新しいissueを作っていただくか、[書籍の問い合わせフォーム](https://gihyo.jp/book/2023/978-4-297-13633-8)からお知らせください。
+
 | 該当箇所 | 誤 | 正 | 対応 | 媒体 |
 |:---------|----|----|----|----|
 | 6.2.3節: `from seqeval.metrics import classification_report`の前の行 <br> 7.4.1節: `from transformers import BatchEncoding, PreTrainedTokenizer`の前の行 |  | `from typing import Any` | 未 | 全て |
