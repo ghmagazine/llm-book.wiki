@@ -12,6 +12,6 @@
 | 6.3.7節: `BertWithCrfForTokenClassification`クラスの`forward`メソッド | `attention_mask: torch.Tensor = None, token_type_ids: torch.Tensor = None, labels: torch.Tensor = None,` | `attention_mask: torch.Tensor \| None = None, token_type_ids: torch.Tensor \| None = None, labels: torch.Tensor \| None = None,` | 未 | 全て |
 | 7.3節 | n-gramに関する説明が繰り返されて表記されている | 繰り返された表記を削除 | 2刷 | ePubのみ |
 | 7.3.2節: `compute_bleu`関数 | `references: list[str]` | `references: list[list[str]]` | 未 | 全て |
-| 8.3.1節: `SimCSEModel`の`encode_texts`メソッド | `# かつ訓練時である場合、...` | `# かつ訓練時でない場合、...` | 未 | 全て |
+| 8.3.1節: `SimCSEModel`クラスの`encode_texts`メソッド | `# かつ訓練時である場合、...` | `# かつ訓練時でない場合、...` | 未 | 全て |
 | 9.3.2節: `_async_batch_run_chatgpt`関数、`batch_run_chatgpt`関数 | `max_tokens: int`, `stop: str \| list[str]` | `max_tokens: int \| None`, `stop: str \| list[str] \| None` | 未 | 全て |
 | 参考文献 | 日本語表記の名前の苗字と名前が逆に表記されている | 苗字と名前を正しい順序で表記する | 未 | 全て |
