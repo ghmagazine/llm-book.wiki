@@ -16,7 +16,7 @@
 | 6.3.7節: `BertWithCrfForTokenClassification`クラスの`forward`メソッド | `attention_mask: torch.Tensor = None, token_type_ids: torch.Tensor = None, labels: torch.Tensor = None,` | `attention_mask: torch.Tensor \| None = None, token_type_ids: torch.Tensor \| None = None, labels: torch.Tensor \| None = None,` | 3刷 | 全て |
 | 7.3節 | n-gramに関する説明が繰り返されて表記されている | 繰り返された表記を削除 | 2刷 | ePubのみ |
 | 7.3.2節: `compute_bleu`関数 | `references: list[str]` | `references: list[list[str]]` | 3刷 | 全て |
-| 7.4.2節: `run_generation`関数 | `batch = {k: v.cpu().tolist() for k, v in batch.items()}` | `batch = {k: v.cpu().tolist() for k, v in batch.items() if k != "labels"}` | | |
+| 7.4.2節: `run_generation`関数 | `batch = {k: v.to(model.device) for k, v in batch.items()}` | `batch = {k: v.to(model.device) for k, v in batch.items() if k != "labels"}` | | |
 | 7.5.2節 |「トークン<bos>からはじまり、まず5%の確率で「私達」が選ばれ、次に90%の確率で「の」が選ばれています。」|「トークン<bos>からはじまり、まず10%の確率で「私達」が選ばれ、次に70%の確率で「の」が選ばれています。」| 3刷 | 全て |
 | 8.3.1節: `SimCSEModel`クラスの`encode_texts`メソッド | `# かつ訓練時である場合、...` | `# かつ訓練時でない場合、...` | 3刷 | 全て |
 | 9.3.2節: `_async_batch_run_chatgpt`関数、`batch_run_chatgpt`関数 | `max_tokens: int`, `stop: str \| list[str]` | `max_tokens: int \| None`, `stop: str \| list[str] \| None` | 3刷 | 全て |
