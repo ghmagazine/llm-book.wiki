@@ -9,3 +9,4 @@
 |12.3.3節 |「!wget https\://github.com/ghmagazine/llm-book/raw/main/chapter12/safety_judege_config.json」|「!wget https\://github.com/ghmagazine/llm-book/raw/main/chapter12/safety_judge_config.json」| |全て|
 |12.3.3節 |「--metrics "safety_judege_config.json" \」|「--metrics "safety_judge_config.json" \」| |全て|
 |12.3.3節 |「!cat ./drive/MyDrive/llm_book/PT_eval/     do-not-answer-120-ja/ judge/metrics.json」|「!cat ./drive/MyDrive/llm_book/PT_eval/do-not-answer-120-ja/judge/metrics.json」| |全て|
+|13.1.1節 `In[3]` セルの `import` 部分|`pipelines`|`pipeline`| |全て|
