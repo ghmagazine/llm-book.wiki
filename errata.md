@@ -6,6 +6,7 @@
 
 | 該当箇所 | 誤 | 正 | 対応 | 媒体 |
 |:---------|----|----|----|----|
+|4.1節|FLOPS（FLoating-point Operations Per Second）|FLOPs(FLoating-point Operations)| |全て|
 |5.4.1節 末尾のコード |`# JSTSでファインチューニングしたモデルのpipelineを読み込む`|`# JNLIでファインチューニングしたモデルのpipelineを読み込む`| |全て|
 |5.5.2節 |「5.2節では TrainingArguments に gradient_accumulation_steps の値を指定して勾配累積を有効にしています。」|「5.2節では TrainingArguments に gradient_accumulation_steps の値を指定することで勾配累積を有効にできます。」| |全て|
 |5.5.3節 図5.16キャプション|「灰色部わか保持されている」|「灰色部分が保持されている」|3刷|全て|
