@@ -17,8 +17,12 @@
 | 6.3.3節: `if best_score < scores["f1-score"]:`の次の行 <br> 6.3.7節: `if best_score < scores["f1-score"]:`の次の行||`best_score = scores["f1-score"]`を追加| | 全て |
 | 6.3.7節: `BertWithCrfForTokenClassification`クラスの`forward`メソッド | `attention_mask: torch.Tensor = None, token_type_ids: torch.Tensor = None, labels: torch.Tensor = None,` | `attention_mask: torch.Tensor \| None = None, token_type_ids: torch.Tensor \| None = None, labels: torch.Tensor \| None = None,` | 3刷 | 全て |
 | 7.3節 | n-gramに関する説明が繰り返されて表記されている | 繰り返された表記を削除 | 2刷 | ePubのみ |
+| 7.3.1節: `compute_rouge`関数 <br> 7.3.2節: `compute_blue`関数 <br> 7.3.3節 `compute_bertscore`関数 | `datasets`の`load_metrics`関数の廃止 | ツールを直で利用 (詳細は[chapter07/7-summarization-generation.ipynb](https://github.com/ghmagazine/llm-book/blob/main/chapter07/7-summarization-generation.ipynb)のコードを参照) |||
+| 7.3.1節: | 「`datasets`ライブラリの`load_metric`関数を用いて、」 | | | |
+| 7.3.2節: | 「ROUGEと同様に`load_metric`関数を用いて、」 | | | |
 | 7.3.2節: `compute_bleu`関数 | `references: list[str]` | `references: list[list[str]]` | 3刷 | 全て |
 | 7.4.2節: `run_generation`関数 | `batch = {k: v.to(model.device) for k, v in batch.items()}` | `batch = {k: v.to(model.device) for k, v in batch.items() if k != "labels"}` | | |
+| 7.4.2節 | `ref_titles = [[tagger.parse(r["title"]).strip()] for r in results]` | `ref_titles = [[tagger.parse(r["title"]).strip() for r in results]]` |||
 | 7.5.2節 |「トークン<bos>からはじまり、まず5%の確率で「私達」が選ばれ、次に90%の確率で「の」が選ばれています。」|「トークン<bos>からはじまり、まず10%の確率で「私達」が選ばれ、次に70%の確率で「の」が選ばれています。」| 3刷 | 全て |
 | 8.3.1節: `SimCSEModel`クラスの`encode_texts`メソッド | `# かつ訓練時である場合、...` | `# かつ訓練時でない場合、...` | 3刷 | 全て |
 | 9.3.2節: `_async_batch_run_chatgpt`関数、`batch_run_chatgpt`関数 | `max_tokens: int`, `stop: str \| list[str]` | `max_tokens: int \| None`, `stop: str \| list[str] \| None` | 3刷 | 全て |
